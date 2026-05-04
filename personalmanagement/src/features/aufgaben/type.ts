@@ -1,0 +1,1 @@
+/*Define la estrucctura de una tarea: categoria , responsabilidad , responsable */

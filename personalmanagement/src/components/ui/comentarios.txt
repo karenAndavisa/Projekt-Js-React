@@ -1,0 +1,11 @@
+/*
+Button : botones reutilizables para toda la aplicacion , estilizados con MUI o Mantine
+
+MOdal: ventana genérica para confirmaciones o formularios
+
+Table: base reutilizable (envoltorio de MUI DataGrid o react-table)
+
+Input: input customizado para formularios
+
+Layout: Escritura general: navbar, sidebar, contenedores principales 
+*/

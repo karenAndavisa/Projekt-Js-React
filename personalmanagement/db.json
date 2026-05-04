@@ -1,0 +1,28 @@
+{
+  "mitarbeiter": [
+    {
+      "id": "1",
+      "name": "Yanet Vilchez",
+      "position": "Entwickler",
+      "gehalt": 3000
+    },
+    {
+      "id": "2",
+      "name": "Silvia Andaviza",
+      "position": "Personalwesen",
+      "gehalt": 2000
+    },
+    {
+      "id": "3",
+      "name": "Rosario Mrin",
+      "position": "Personalverwalter",
+      "gehalt": 3200
+    },
+    {
+      "id": 4,
+      "name": "Luisa Urtado",
+      "position": "parada",
+      "gehalt": 1000
+    }
+  ]
+}

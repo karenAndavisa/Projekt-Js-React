@@ -1,0 +1,1 @@
+/*Hook , para manejar alertas globales o toasts*/

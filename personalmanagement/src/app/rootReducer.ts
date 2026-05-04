@@ -1,0 +1,1 @@
+/*Combina varios reducers grandes en una sola función reductora. Útil cunado la aplicación tiene muchos módulos o lógica compleja*/

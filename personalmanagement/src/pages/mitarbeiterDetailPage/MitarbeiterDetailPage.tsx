@@ -1,0 +1,1 @@
+/*Página con detalle de un empleado: datos personales, estado de contrato, atreas asociadas*/

@@ -1,0 +1,1 @@
+/*Hook que espera un tiempo antes de ejecutar una acción, util para buscadores*/

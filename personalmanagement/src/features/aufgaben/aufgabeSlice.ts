@@ -1,0 +1,1 @@
+/*Estado global de la tarea lista. filtrado , asignacion , estados*/

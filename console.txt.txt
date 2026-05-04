@@ -1,0 +1,50 @@
+Crear el proyecto con Vite (React + TS)
+npm create vite@latest personalmanagement --template react-ts
+PS C:\Users\alfa\Desktop\ReactProject> cd personalmanagement
+PS C:\Users\alfa\Desktop\ReactProject\personalmanagement> npm install
+
+dependencias:
+
+React Router
+PS C:\Users\alfa\Desktop\ReactProject\personalmanagement> npm install react-router-dom
+
+Redux Toolkit + React Redux
+PS C:\Users\alfa\Desktop\ReactProject\personalmanagement> npm install @reduxjs/toolkit react-redux
+
+React Hook Form
+PS C:\Users\alfa\Desktop\ReactProject\personalmanagement> npm install react-hook-form
+
+Material UI
+npm install @mui/material @mui/icons-material @emotion/react @emotion/styled
+
+json-server (solo en entorno local)
+PS C:\Users\alfa\Desktop\ReactProject\personalmanagement> npm install json-server --save-dev
+
+axios
+npm install axios
+
+Usar MUI DataGrid recomendado en internet por ser ligera y simple de controlar y tieen tablas bonitas  
+
+PS C:\Users\alfa\Desktop\ReactProject\personalmanagement> npm install @mui/material @emotion/react @emotion/styled
+
+C:\Users\alfa\Desktop\ReactProject\personalmanagement> npm install @mui/x-data-grid
+
+npm run dev
+
+
+
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+
+Json-server
+
+// es mejor sin g=global
+PS C:\Users\alfa\Desktop\ReactProject\personalmanagement> npm install -g json-server
+
+C:\Users\alfa\Desktop\ReactProject\personalmanagement> json-server --watch db.json --port 3001
+Endpoints:
+http://localhost:3001/mitarbeiter
+
+
+
+
+

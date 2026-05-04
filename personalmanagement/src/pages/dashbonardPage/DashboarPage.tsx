@@ -1,0 +1,1 @@
+/*página proncipal , con estadisticas y resumen general del sistema (empleados , tareas alertas)*/
